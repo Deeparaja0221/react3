@@ -15,7 +15,7 @@ function App() {
         <Link to="/Home" >Home</Link>
         <Link to="/Users">Users</Link>
         <Link to="/About">About</Link>
-        <Link to="/Contact">Contact</Link>
+        <Link to="/Contact">Contact1</Link>
       </div>
 
 
